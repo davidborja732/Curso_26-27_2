@@ -40,7 +40,7 @@ public class Main {
             }else{
                 System.out.println("Archivo no existente");
             }
-            //listapedidos.forEach(System.out::println);
+            listapedidos.forEach(System.out::println);
 
             // Apartado 2
             System.out.println("Consulta 1");
